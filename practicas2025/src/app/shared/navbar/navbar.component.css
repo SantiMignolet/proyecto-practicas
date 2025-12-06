@@ -1,0 +1,122 @@
+.bi-cart {
+  font-size: 1.5rem;
+  margin-right: 5px;
+}
+
+.navbar-logo {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.1em;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-item {
+  margin-left: 15px;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff;
+}
+
+.navbar-nav .nav-link.active {
+  color: #f8f9fa;
+}
+
+.custom-navbar {
+  background-color: #1A1A1A;
+}
+
+.navbar {
+  font-family: 'didot';
+  height: 100px;
+}
+
+nav {
+  width: 100%;
+}
+
+.inicio-sesion-nv i {
+  font-size: 1.7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.inicio-sesion-nv {
+  display: flex;
+  align-items: center;
+}
+
+html, body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ======================= */
+/*        MEGAMENU         */
+/* ======================= */
+
+/* ======================= */
+/*        MEGAMENU         */
+/* ======================= */
+
+.mega-categorias {
+  position: relative;
+}
+
+.mega-categorias .mega-menu {
+  display: none;   /* ← SOLO ESTE DISPLAY */
+  position: absolute;
+  top: 35px;
+  left: 0;
+  width: 600px;
+  background-color: #c7eef6;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+  z-index: 9999;
+  justify-content: space-between;
+}
+
+.mega-menu.show {
+  display: flex !important;   /* ← ESTE ES EL QUE LO ABRE */
+}
+
+.mega-menu .mega-col {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mega-menu h5 {
+  color: #004c66;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.mega-menu a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: black;
+  margin: 4px 0;
+}
+
+.mega-menu a:hover {
+  text-decoration: underline;
+  font-weight: bold;
+}

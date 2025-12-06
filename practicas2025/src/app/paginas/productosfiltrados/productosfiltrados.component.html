@@ -1,0 +1,13 @@
+<div class="productos-filtrados-container">
+  <h2>Productos filtrados</h2>
+  <div *ngIf="productos.length === 0">No hay productos para mostrar.</div>
+  
+  <div class="productos-grid">
+    <div class="producto-card" *ngFor="let p of productos">
+      <img [src]="'http://localhost/api_proyecto/public/uploads/' + p.imagen" alt="">
+      <h3>{{ p.nombre }}</h3>
+      <p>{{ p.descripcion }}</p>
+      <p>Precio: ${{ p.precio }}</p>
+    </div>
+  </div>
+</div>
