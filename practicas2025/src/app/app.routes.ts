@@ -10,7 +10,8 @@ import { RegistroComponent } from './auth/registro/registro.component';
 import { AdminComponent } from './paginas/admin/admin.component';
 import { NuestraempresaComponent } from './paginas/nuestraempresa/nuestraempresa.component';
 import { NovedadesComponent } from './paginas/novedades/novedades.component';
-import { ProductosFiltradosComponent } from './paginas/productosfiltrados/productosfiltrados.component';
+import { BotonarrepentimientoComponent } from './shared/footer/botonarrepentimiento/botonarrepentimiento.component';
+import { ReactiveFormsModule } from '@angular/forms';
 
 export const routes: Routes = [
   { path: '', redirectTo: '/inicio', pathMatch: 'full' },
@@ -25,7 +26,7 @@ export const routes: Routes = [
   { path: 'registro', component: RegistroComponent },
   { path: 'admin', component: AdminComponent },
   { path: 'novedades', component: NovedadesComponent },
+  {path:'botondearrepentimiento',component:BotonarrepentimientoComponent}
 
-  // ✅ RUTAS DINÁMICAS PARA FILTRADO
-  { path: 'productos/:tipo/:valor', component: ProductosFiltradosComponent }
+
 ];

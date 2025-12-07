@@ -8,12 +8,12 @@
 
       <div class="card">
 
-        <img [src]="producto.imagen" alt="{{ producto.nombre }}" class="product-image">
+        <img [src]="'http://localhost/api_proyecto/public/uploads/' + producto.imagen" alt="{{ producto.nombre }}" class="product-image">
 
         <div class="card-body">
           <h2 class="card-title">{{ producto.nombre }}</h2>
           <p class="card-text">{{ producto.descripcion }}</p>
-          <p class="card-price">Precio: {{ producto.precio | currency }}</p>
+          <p class="card-price">Precio: {{ producto.precio }}</p>
           <p *ngIf="producto.stock !== undefined">Stock: {{ producto.stock }}</p>
 
           <div class="d-flex justify-content-center align-items-center">
@@ -35,6 +35,10 @@
 
     </ng-container>
 
+  </ng-container>
+
+  <ng-container *ngIf="!productos || productos.length === 0">
+    <p class="text-center">No hay productos para mostrar.</p>
   </ng-container>
 
 </div>
